@@ -5,11 +5,11 @@ const Hero = ({title,subtitle}) => {
     <div>
 
          {/* <!-- Here is the hero section --> */}
-   <section className="bg-gradient-to-r from-gray-900 via-black to-gray-900 py-16 mb-6">
-  <div className="max-w-4xl mx-auto px-6 text-center text-white">
+   <section className="  bg-gradient-to-r from-gray-900 via-black to-gray-900 py-16 mb-6">
+  <div className="max-w-8xl mx-auto px-6 text-center text-white">
     
     {/* Title */}
-    <h1 className="font-extrabold text-3xl md:text-5xl lg:text-6xl mb-4">
+    <h1 className=" mt-24 font-extrabold text-3xl md:text-5xl lg:text-6xl mb-4">
       {title}
     </h1>
 
